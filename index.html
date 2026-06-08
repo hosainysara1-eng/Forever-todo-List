@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To do list</title>
+    <link rel="stylesheet" href="./app.css">
+</head>
+
+<body onload="loadTasksFromLocal()">
+    <div class="modal-screen hidden">
+        <div class="modal-box">
+            <div class="modal-box__inner">
+                <div class="box-inner__title">
+                    <h3 class="inner-title__text">ایجاد تودو</ا>
+                </div>
+                <button class="box-inner__exit">
+                    <svg class="size-6 exit-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                        stroke-width="2.4" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+                <div class="box-inner__input">
+                    <input type="text" class="new-todo" placeholder="عنوان تودو را وارد کنید ... ">
+                </div>
+                <div class="box-inner__btns">
+                    <button class="modal-add__btn">ایجاد</button>
+                    <button class="modal-cancel__btn">انصراف</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="to-do-list">
+            <div class="header">
+                <h3 class="header-text">تودو لیست شما❤️</h3>
+            </div>
+            <div class="change-buttons">
+                <div class="btn-holder">
+                    <button class="all-task__btn">
+                        <span class="types-text">همه</span>
+                        <svg class="size-4 all-task__icon" xmlns="http://www.w3.org/2000/svg" fill="none"
+                            viewBox="0 0 24 24" stroke-width="3" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5 8.25 12l7.5-7.5"></path>
+                        </svg>
+                        <div class="types-list">
+                            <a class="types-list__item" data-type="all">همه</a>
+                            <a class="types-list__item" data-type="completed">تکمیل شده ها</a>
+                            <a class="types-list__item" data-type="uncompleted">تکمیل نشده ها</a>
+                        </div>
+                    </button>
+                </div>
+                <div class="btn-holder">
+                    <button class="add-task__btn">ایجاد
+                        <svg class="size-4 add-task__icon" xmlns="http://www.w3.org/2000/svg" fill="none"
+                            viewBox="0 0 24 24" stroke-width="3" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            <div class="list-box">
+                <!--? Loaded from js -->
+            </div>
+        </div>
+    </div>
+    <script src="./app.js"></script>
+</body>
+
+</html>
